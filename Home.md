@@ -53,7 +53,7 @@ The entire map is made by Vechs from scratch. There are no minerals except the o
 
 Monsters have custom loot tables, though, which means they drop valuable stuff when you kill them:
 
-* Zombies often drop bread, wooden or stone swords and pickaxes.
+* Zombies often drop bread, wooden or stone swords and axes.
 * Spiders regularly drop meat.
 * Creepers often drop wood blocks or pressure plates. (The pressure plates is the official cooking fuel of the server. Learn to love 'em!)
 * Skeletons drop bows and arrows, besides the other stuff.
@@ -65,11 +65,11 @@ Monsters have custom loot tables, though, which means they drop valuable stuff w
 
 The tools are in very short supply as well.
 
-The pickaxes are best when fighting monsters one by one; a wooden pickaxe deals more damage than an iron sword. But the swords have knockback, particularly the Minecraft 1.9+ awesome multi-enemy knockback, so they're good when a lot of zombies are attacking you. The swords are also a more frequent drop than pickaxes, so kind of less valuable at the start.
+The axes are best when fighting monsters one by one; a wooden axe deals more damage than an iron sword. But the swords have knockback, particularly the Minecraft 1.9+ awesome multi-enemy knockback, so they're good when a lot of zombies are attacking you. The swords are also a more frequent drop than axes, so kind of less valuable at the start.
 
 Remember that you shouldn't spam (i.e. attack frequently) in Minecraft 1.9+.
 
-There are some chests for new players at the spawn, and there are community chests at the East Watch (the first outpost outside the city) and inside the various forts. People often dump unneeded tools there, so if you're a new player, you can stock up on wooden pickaxes and swords there, potentially even something better.
+There are some chests for new players at the spawn, and there are community chests at the East Watch (the first outpost outside the city) and inside the various forts. People often dump unneeded tools there, so if you're a new player, you can stock up on wooden axes and swords there, potentially even something better.
 
 
 ### Resources: Food
