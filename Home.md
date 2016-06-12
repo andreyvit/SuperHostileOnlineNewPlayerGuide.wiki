@@ -5,9 +5,35 @@ Hey! I'm andreyvit, and I'm barely surviving on the SHO server by Vechs.
 As a software developer, I'm used to _everything_ being documented, I can't stand implicit things that you need to discover yourself (no fun in it for me) and I also can't stand accumulating knowledge without sharing it. So, while I'm by no means a professional player, here are some things I've learned so far.
 
 
+## Locations
+
+You get spawned in the city named Valgarde. It's a safe area (a void biome) with no monster spawns.
+
+The city has:
+
+* a spawn area at the center; if you die, or when you teleport back into the city, you appear here.
+* a market where you can buy stuff for gold
+* a scrapyard where you can sell some low-level common items for very small amounts of gold
+* a warp plaza, which can teleport you into other areas, usually for a price in XP levels
+* the city gates that lead you out of the city and into an area (called Eastern Commons) where you fight monsters
+* a bunch of apartments and land plots that you can buy to store your stuff in and to build on
+
+Then there's the Easter Commons area, which starts with East Watch — a safe-ish outpost with chests, enderchests, stoves, etc, and the gates leading to the wilderness. The bottom floor of East Watch has a free teleporter back to the city, which you can use to save on food going back.
+
+(In general, Vechs mentioned that all teleporters _back_ into the city are free, but the teleporters _out_ of the city generally cost you XP levels.)
+
+The wilderness has a number of community-built fortresses and a stone road. This stuff changes every week; read the signs. It typically has a mushroom farm, a few good areas to fight monsters (with a fortress/outpost building nearby where you can hide while regenerating health or to sort your inventory), and some pathways to the fun areas of the week, esp. to the dungeon.
+
+The dungeon is a collection of mini-maps built by Vechs. It currently has 4 floors. You come in at the 1st floor, and have to progress forward until you exit floor 4, at which point you get ‘attuned to the Golden Jungle’. Generally, everybody dies on floor 2, and floor 1, 3, 4 are not that hard. See more about the dungeon below.
+
+The Golden Jungle is an area like East Commons, but slightly more comfortable for fighting monsters. You only get access to it after completing the 4 dungeon floors. After you do that, you can use a free teleporter at the warp plaza to go in an out. (Don't ask me about the GJ; I only saw it on youtube — blame that damned dungeon floor 2.)
+
+Parts of the Golden Jungle are safe, because there's housing that you can buy there as well.
+
+
 ## Currency
 
-The server uses gold as its main currency. 1g (nugget), 1G (ingot = 9g), 1GG (block = 9G = 81gg). You use gold to buy stuff like food and shields.
+The server uses gold as its main currency: 1g (golden nugget), 1G (golden ingot = 9g), 1GG (a block of gold = 9G = 81gg). You use gold to buy stuff like food and shields.
 
 There's also XP. It is needed to buy a plot of land or an apartment, and also to go into the dungeon. An apartment costs 35 levels or more, and a single visit to the dungeon costs 25 to 35 levels, so you'll need a lot of those levels. Monsters drop lots of XP bottles; save them up until the times comes to use them. (The levels that are on you will obviously be lost every time you die.)
 
@@ -75,8 +101,23 @@ You will easily get a lot of chainmail chest plates and boots from regular monst
 
 The monsters will sometimes also drop various enchanted golden or leather armor. It's usually almost completely broken, so I haven't found much use for it so far. I actually thought that almost-broken golden armor to be totally useless (because it breaks in a heartbeat!), but youtubers seem to value it, so maybe it does have some use. Dunno.
 
+
+## Resources: Gold
+
+You need gold, and you need lots of it.
+
+The main way to get it is to kill monsters. There's no way around it; to get established, you need a good bunch of gold, and to get that, you need to kill a lot of monsters.
+
+There's also a scrapyard (turn to the right at the last intersection before leaving the city); you can sell bows (1g), stone tools (1g), golden armor (2g) and leather (1g per 2 pieces) there. In particular, you tend to get a good number of extra bows that you can scrap. It's a cheap way to get gold (it's always best to gift those extra tools to someone in need), but when you're a new player yourself, it's all about survival.
+
+Hint: when you get more than a stack of nuggets, you can only store golden ingots to save space in your enderchest.
+
+
 ## Housing
 
 You can buy land plots or apartments. Early June, Vechs introduced a “single property per player” rule, so you'll only be able to buy one, but you can later sell (or abandon) a property to buy another one.
 
+There are plots and apartments in the city and in the Golden Jungle. You probably want to start with buying one in the city, because the enderchest alone will probably not be enough to store everything you need to complete the dungeon.
+
+The cheapest apartments cost 35 levels, and the price goes up for bigger ones. Land plots cost 70 levels, I think, although I'm not sure about that.
 
