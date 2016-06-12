@@ -6,6 +6,8 @@ As a software developer, I'm used to _everything_ being documented, I can't stan
 
 So, while I'm by no means a professional player, here are some things I've learned so far.
 
+You are free to edit this guide. (You'll need a free GitHub account for that, probably. Don't worry, it's awesome, GitHub is a tool we developers use to work together.) Maybe add an intro of yours as well, if you make major changes.
+
 
 ## Locations
 
@@ -164,10 +166,5 @@ Here's what I think you should do instead. Walk in, get to that point on floor 2
 
 Also, midway to that last safe point, there's a place where coal spawns. You'll probably see people mining for it. Get some coal to make torches, that's a lot cheaper than buying them for 10g per 11 torches at the market.
 
-I will let you know how this new strategy worked for me, as soon as I can bear Minecraft again after my recent dying spree.
-
-
-
-
-
+I will let you know how this new strategy works for me, as soon as I can bear Minecraft again after my recent dying spree.
 
