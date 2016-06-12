@@ -39,7 +39,7 @@ Parts of the Golden Jungle are safe, because there's housing that you can buy th
 
 The server uses gold as its main currency: 1g (golden nugget), 1G (golden ingot = 9g), 1GG (a block of gold = 9G = 81gg). You use gold to buy stuff like food and shields.
 
-There's also XP. It is needed to buy a plot of land or an apartment, and also to go into the dungeon. An apartment costs 35 levels or more, and a single visit to the dungeon costs 25 to 35 levels, so you'll need a lot of those levels. Monsters drop lots of XP bottles; save them up until the times comes to use them. (The levels that are on you will obviously be lost every time you die.)
+There's also XP. It is needed to buy a plot of land or an apartment, and also to go into the dungeon. An apartment costs 35 levels or more, and a single full run of the dungeon costs 25 to 35 levels, so you'll need a lot of those levels. Monsters drop lots of XP bottles; save them up until the times comes to use them. (The levels that are on you will obviously be lost every time you die.)
 
 
 ## Resources
@@ -156,14 +156,16 @@ Once you're comfortable killing monsters in the East Commons, you can head into 
 
 ## Dungeon
 
-The dungeon on scary, but it's mostly scary from mid-floor 2. Floor 1 is very easy, and youtubers seem to say that floors 3 and 4 are relatively easy as well.
+The dungeon is scary, but it's mostly scary from mid-floor 2. Floor 1 is very easy, and youtubers seem to say that floors 3 and 4 are relatively easy as well.
 
-The dungeon respawns, randomly, every 15-20 minutes or so. All the blocks inside are reverted to the initial state, while monsters and players remain. (This respawning is responsible for the major, almost unbearable lag on the server. Duh.)
+You can get to the start of the dungeon via the Warp Plaza for 10 levels, or you can run there through East Commons for free. Starting the first floor costs 10 levels, and starting each subsequent floor costs extra 5 levels. So a full run costs 25 to 35 levels. (If you're using XP bottles to obtain those levels, bring the bottles with you and only use the minimum amount you need to teleport to the next level!)
 
-I've tried speed-running the dungeon like those awesome youtube folks do. I almost made it, but died. Then I died a lotta times trying to get my things or to get to the end of floor 2 again. Don't do it, it doesn't work. It's madness out there from the middle of floor 2 on.
+The dungeon respawns, randomly, every 15-20 minutes or so. All the blocks inside are reverted to the initial state, while monsters and players remain. The torches disappear as well. (This respawning is responsible for the major, almost unbearable lag on the server. Duh.)
 
-Here's what I think you should do instead. Walk in, get to that point on floor 2 where it's safe, but there's madness ahead, and just stay in there killing monsters from relative safety, until your inventory full of good stuff, then walk back out of the dungeon, store that stuff, then go in again. This should get you a lot more XP and monster drops than fighting in East Commons, and will also give you occasional amazing loot as well.
+I've tried speed-running the dungeon like those awesome youtube folks do. I almost made it through floor 2, but died at the end. Then I died a lotta times trying to get my things or to get to the end of floor 2 again. Don't do it, it doesn't work. It's madness out there from the middle of floor 2 on.
 
-Also, midway to that last safe point, there's a place where coal spawns. You'll probably see people mining for it. Get some coal to make torches, that's a lot cheaper than buying them for 10g per 11 torches at the market.
+Here's what I think you should do instead. Walk in, get to that point on floor 2 where it's safe, but there's madness ahead, and just stay in there killing monsters from relative safety until your inventory gets full of good stuff, then walk back out of the dungeon, put that stuff away, then go in again. This should get you a lot more XP and monster drops than fighting in East Commons, and will also give you occasional amazing loot as well.
+
+Also, midway to that last safe point on floor 2, there's a place where coal spawns. You'll probably see other players mining it. Get some coal to make torches, that's a lot cheaper than buying them for 10g per 11 torches at the market.
 
 I will let you know how this new strategy works for me, as soon as I can bear Minecraft again after my recent dying spree.
