@@ -11,7 +11,7 @@ You are free to edit this guide. (You'll need a free GitHub account for that, pr
 
 ## Locations
 
-You get spawned in the city named Valgarde. It's a safe area (a void biome) with no monster spawns.
+You get spawned in a city named Valgarde. It's a safe area with no monster spawns (a void biome).
 
 The city has:
 
@@ -22,9 +22,9 @@ The city has:
 * the city gates that lead you out of the city and into an area (called Eastern Commons) where you fight monsters
 * a bunch of apartments and land plots that you can buy to store your stuff in and to build on
 
-Then there's the Easter Commons area, which starts with East Watch — a safe-ish outpost with chests, enderchests, stoves, etc, and the gates leading to the wilderness. The bottom floor of East Watch has a free teleporter back to the city, which you can use to save on food going back.
+Then there's the Eastern Commons area, which starts with East Watch — a safe-ish outpost with chests, enderchests, stoves, etc, and the gates leading to the wilderness. The bottom floor of East Watch has a free teleporter back to the city, which you can use to save on food going back.
 
-(In general, Vechs mentioned that all teleporters _back_ into the city are free, but the teleporters _out_ of the city generally cost you XP levels.)
+(In general, Vechs mentioned that all teleporters _back_ into the city are free, but the teleporters _out_ of the city cost you XP levels.)
 
 The wilderness has a number of community-built fortresses and a stone road. This stuff changes every week; read the signs. It typically has a mushroom farm, a few good areas to fight monsters (with a fortress/outpost building nearby where you can hide while regenerating health or to sort your inventory), and some pathways to the fun areas of the week, esp. to the dungeon.
 
@@ -114,7 +114,7 @@ The main way to get it is to kill monsters. There's no way around it; to get est
 
 There's also a scrapyard (turn to the right at the last intersection before leaving the city); you can sell bows (1g), stone tools (1g), golden armor (2g) and leather (1g per 2 pieces) there. In particular, you tend to get a good number of extra bows that you can scrap. It's a cheap way to get gold (it's always best to gift those extra tools to someone in need), but when you're a new player yourself, it's all about survival.
 
-Hint: when you get more than a stack of nuggets, you can only store golden ingots to save space in your enderchest.
+Hint: when you get more than a stack of nuggets, you can switch to storing golden ingots to save space in your enderchest.
 
 
 ## Housing
@@ -167,4 +167,3 @@ Here's what I think you should do instead. Walk in, get to that point on floor 2
 Also, midway to that last safe point, there's a place where coal spawns. You'll probably see people mining for it. Get some coal to make torches, that's a lot cheaper than buying them for 10g per 11 torches at the market.
 
 I will let you know how this new strategy works for me, as soon as I can bear Minecraft again after my recent dying spree.
-
