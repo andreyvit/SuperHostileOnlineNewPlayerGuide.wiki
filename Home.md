@@ -2,7 +2,9 @@
 
 Hey! I'm andreyvit, and I'm barely surviving on the SHO server by Vechs.
 
-As a software developer, I'm used to _everything_ being documented, I can't stand implicit things that you need to discover yourself (no fun in it for me) and I also can't stand accumulating knowledge without sharing it. So, while I'm by no means a professional player, here are some things I've learned so far.
+As a software developer, I'm used to _everything_ being documented, I can't stand implicit things that you need to discover yourself (no fun in it for me) and I also can't stand accumulating knowledge without sharing it.
+
+So, while I'm by no means a professional player, here are some things I've learned so far.
 
 
 ## Locations
@@ -120,4 +122,52 @@ You can buy land plots or apartments. Early June, Vechs introduced a “single p
 There are plots and apartments in the city and in the Golden Jungle. You probably want to start with buying one in the city, because the enderchest alone will probably not be enough to store everything you need to complete the dungeon.
 
 The cheapest apartments cost 35 levels, and the price goes up for bigger ones. Land plots cost 70 levels, I think, although I'm not sure about that.
+
+
+## Discord
+
+There's a community chatroom that you can (and _should_) join, in an app called [Discord](https://discordapp.com). Install it, then ping StormyLaura to get an invitation link. (Possibly other admins will do as well, not sure. That's the thing about this server, you're never sure about anything because nobody spells things out!)
+
+It's very useful to get SHO server news (there's a channel for that), ask moderators about stuff (there's a channel for that), and generally discuss anything in a more comfortable format that the built-in Minecraft chat.
+
+There's also a voice chat in there. Not sure how useful it is, but I find it a great background for working, so you might enjoy just leaving it on. :-)
+
+Discord is great about not eating too much of your CPU and battery.
+
+
+## The Strategy, or how to survive
+
+When you start, food is going to be your biggest problem. Go to East Commons and fight monsters to get gold. Reuse whatever food you get from monsters. Put anything valuable into an enderchest. When you run out of food and have accumulated some gold, go back into the city, buy some bread or steak, and continue fighting monsters.
+
+Be sure to use the community chests to get some initial tools. You may also want to ask in the chat, someone might be willing to get you a bit of starting gear or food, especially if you die and find yourself completely miserable.
+
+Use that community mushroom farm! It's great at proving free food _and_ nearly-free monster drops (there's usually a bunch of monsters in there that you can kill easily).
+
+Avoid skeletons, they deal a lot of damage, which means they use up a lot of food healing. Just don't come near them; try to get zombies to go to you instead. Be sure to kill some spiders to get steaks.
+
+You can also go fishing if you find water; I'm not sure where it is, though, you may want to ask around.
+
+People advised me against buying shields for a while, and I agree. Shields cost 80g, which can also buy you 20 steaks or 20 golden carrots.
+
+Once you're comfortable killing monsters in the East Commons, you can head into the dungeon.
+
+
+## Dungeon
+
+The dungeon on scary, but it's mostly scary from mid-floor 2. Floor 1 is very easy, and youtubers seem to say that floors 3 and 4 are relatively easy as well.
+
+The dungeon respawns, randomly, every 15-20 minutes or so. All the blocks inside are reverted to the initial state, while monsters and players remain. (This respawning is responsible for the major, almost unbearable lag on the server. Duh.)
+
+I've tried speed-running the dungeon like those awesome youtube folks do. I almost made it, but died. Then I died a lotta times trying to get my things or to get to the end of floor 2 again. Don't do it, it doesn't work. It's madness out there from the middle of floor 2 on.
+
+Here's what I think you should do instead. Walk in, get to that point on floor 2 where it's safe, but there's madness ahead, and just stay in there killing monsters from relative safety, until your inventory full of good stuff, then walk back out of the dungeon, store that stuff, then go in again. This should get you a lot more XP and monster drops than fighting in East Commons, and will also give you occasional amazing loot as well.
+
+Also, midway to that last safe point, there's a place where coal spawns. You'll probably see people mining for it. Get some coal to make torches, that's a lot cheaper than buying them for 10g per 11 torches at the market.
+
+I will let you know how this new strategy worked for me, as soon as I can bear Minecraft again after my recent dying spree.
+
+
+
+
+
 
